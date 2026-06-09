@@ -24,5 +24,5 @@ Both projects were implemented using Python, Pandas, Scikit-Learn, TF-IDF Vector
 
 Overall, these projects provided me with valuable hands-on experience in Artificial Intelligence and Machine Learning. They improved my understanding of Natural Language Processing concepts and strengthened my problem-solving skills. The internship gave me confidence in building real-world AI applications and motivated me to continue learning advanced machine learning and data science technologies in the future.
 
- OUTPUTS :  
+ OUTPUTS :  https://github.com/shireensana/Artificial-Intelligence-codectechnologies-Internship/issues/1#issue-4626138042
  
